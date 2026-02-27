@@ -118,8 +118,8 @@ class Team(bs.Team[Player]):
 class HockeyGame(bs.TeamGameActivity[Player, Team]):
     """Futbol soccer game."""
 
-    name = 'Smoke - Soccer'
-    description = 'Made by Smoke\nSoccer!!'
+    name = 'RD - RCF'
+    description = 'Made by Spaz\nSoccer!!'
     available_settings = [
         bs.IntSetting(
             'Score to Win',
@@ -446,3 +446,4 @@ class HockeyGame(bs.TeamGameActivity[Player, Team]):
         self._flash_puck_spawn()
         assert self._puck_spawn_pos is not None
         self._puck = Puck(position=self._puck_spawn_pos)
+
